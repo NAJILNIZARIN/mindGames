@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 
 class HomeView extends StatelessWidget {
   const HomeView({super.key});
@@ -12,9 +13,11 @@ class HomeView extends StatelessWidget {
         backgroundColor: Colors.transparent,
         elevation: 0,
       ),
-      body: ListView(
-        padding: const EdgeInsets.all(20),
+      body: Stack(
         children: [
+          ListView(
+            padding: const EdgeInsets.all(20),
+            children: [
           _buildGameCard(
             context,
             title: 'Mind Reader',
@@ -61,6 +64,22 @@ class HomeView extends StatelessWidget {
             icon: Icons.fingerprint,
             color: Colors.purpleAccent,
             onTap: () => Get.toNamed('/lucky-finger'),
+          ),
+            ],
+          ),
+          // Test Crashlytics button (remove in production)
+          Positioned(
+            bottom: 20,
+            right: 20,
+            child: FloatingActionButton(
+              mini: true,
+              backgroundColor: Colors.red,
+              onPressed: () {
+                // Test crash for Crashlytics
+                FirebaseCrashlytics.instance.crash();
+              },
+              child: const Icon(Icons.bug_report, color: Colors.white),
+            ),
           ),
         ],
       ),

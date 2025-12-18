@@ -214,6 +214,7 @@ class ScreamMeterView extends StatelessWidget {
                         child: const Text(
                           "SCREAM!",
                           style: TextStyle(
+                            color: Colors.white,
                             fontSize: 24,
                             fontWeight: FontWeight.bold,
                           ),

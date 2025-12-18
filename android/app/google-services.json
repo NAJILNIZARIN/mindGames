@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "809480616052",
+    "project_id": "mindgames-5592e",
+    "storage_bucket": "mindgames-5592e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809480616052:android:96744b50c7480e72a03921",
+        "android_client_info": {
+          "package_name": "com.vbmindgames"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8sPrDWV2K5prH80OMOPt62wjiR24-4JQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

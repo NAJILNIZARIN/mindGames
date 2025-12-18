@@ -70,7 +70,7 @@ class MindReaderController extends GetxController {
       ),
       confirm: ElevatedButton(
         onPressed: () => Get.back(),
-        style: ElevatedButton.styleFrom(backgroundColor: const Color(0xFF00C8FF)),
+        style: ElevatedButton.styleFrom(backgroundColor: Colors.white),
         child: const Text('AMAZING!'),
       ),
     );

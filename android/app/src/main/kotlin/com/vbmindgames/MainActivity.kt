@@ -1,4 +1,4 @@
-package com.example.mind_games
+package com.vbmindgames
 
 import io.flutter.embedding.android.FlutterActivity
 
